@@ -68,7 +68,7 @@ npm install
 npx expo start
 ```
 
-> **Note:** the app calls the API at `http://192.168.56.1:5000`. Replace this with your computer's local IP address in `ModelPage.jsx` and `Model.jsx`.
+> **Note:** the app calls the API at `http://localIP:5000`. Replace this with your computer's local IP address in `ModelPage.jsx` and `Model.jsx`.
 
 ## Author
 
